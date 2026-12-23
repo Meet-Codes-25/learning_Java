@@ -1,0 +1,12 @@
+// java is strong type language..
+
+class Addition 
+{
+    public static void main(String args[])
+    {
+        int num1 = 10;
+        int num2 = 20;
+        int num3 =num1 + num2;
+        System.out.println("The addition of two number which is num1 : " + num1 +" and num2 : "+ num2 +" is: " + num3);
+    }
+}
