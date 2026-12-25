@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Primitive Variables</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        header h1 {
+            font-size: 36px;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            color: #cbd5e1;
+        }
+
+        nav {
+            background: #1e3a8a;
+            padding: 14px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #facc15;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px #00000010;
+        }
+
+        h2 {
+            color: #1e3a8a;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 8px;
+        }
+
+        h3 {
+            color: #334155;
+            margin: 15px 0 8px;
+        }
+
+        ul {
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .highlight {
+            background: #eff6ff;
+            padding: 15px;
+            border-left: 4px solid #2563eb;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+
+        code {
+            background: #e2e8f0;
+            padding: 3px 7px;
+            border-radius: 4px;
+        }
+
+        pre {
+            background: #172554;
+            color: #f8fafc;
+            padding: 18px;
+            border-radius: 8px;
+            overflow-x: auto;
+            margin-top: 12px;
+            margin-bottom: 12px;
+        }
+
+        pre code {
+            background: transparent;
+            color: inherit;
+            padding: 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid #e2e8f0;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background: #1e3a8a;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background: #f1f5f9;
+        }
+
+        footer {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 28px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            section {
+                padding: 18px;
+            }
+
+            .table-wrapper {
+                overflow-x: auto;
+            }
+
+            table {
+                font-size: 13px;
+            }
+
+            th, td {
+                padding: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>☕ Java Primitive Variables</h1>
+        <p>Learn • Understand • Practice • Build</p>
+    </header>
+
+    <nav>
+        <a href="#introduction">Introduction</a>
+        <a href="#sizes">Sizes</a>
+        <a href="#program">Program</a>
+        <a href="#suffixes">L and f</a>
+        <a href="#conversion">Conversion</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- Introduction -->
+
+        <section id="introduction">
+            <h2>1. Primitive Variables in Java</h2>
+
+            <p>
+                Java has two main categories of data types:
+                primitive types and reference types.
+            </p>
+
+            <p>
+                Primitive variables store simple values
+                such as integers, decimal numbers,
+                characters, and boolean values.
+            </p>
+
+            <div class="highlight">
+                <strong>Examples:</strong>
+                int, float, double, char, boolean,
+                byte, short, and long.
+            </div>
+        </section>
+
+        <!-- Sizes -->
+
+        <section id="sizes">
+            <h2>2. Sizes of Primitive Data Types</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Data Type</th>
+                            <th>Size</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>byte</td>
+                            <td>1 byte</td>
+                        </tr>
+
+                        <tr>
+                            <td>short</td>
+                            <td>2 bytes</td>
+                        </tr>
+
+                        <tr>
+                            <td>int</td>
+                            <td>4 bytes</td>
+                        </tr>
+
+                        <tr>
+                            <td>long</td>
+                            <td>8 bytes</td>
+                        </tr>
+
+                        <tr>
+                            <td>float</td>
+                            <td>4 bytes</td>
+                        </tr>
+
+                        <tr>
+                            <td>double</td>
+                            <td>8 bytes</td>
+                        </tr>
+
+                        <tr>
+                            <td>char</td>
+                            <td>2 bytes</td>
+                        </tr>
+
+                        <tr>
+                            <td>boolean</td>
+                            <td>Not fixed by Java specification</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="highlight">
+                <strong>Remember:</strong>
+                1 byte = 8 bits.
+            </div>
+        </section>
+
+        <!-- Java Program -->
+
+        <section id="program">
+            <h2>3. Java Program</h2>
+
+            <pre><code>class VariableExample {
+
+    public static void main(String[] args) {
+
+        int i = 15;
+        short sh = 901;
+        long l = 123456789L;
+        byte b = 127;
+
+        float f = 3.14f;
+        double d = 3.14159265358979323846;
+
+    }
+}</code></pre>
+
+            <div class="highlight">
+                <strong>Explanation:</strong>
+
+                <ul>
+                    <li><code>int</code> stores integer values.</li>
+                    <li><code>short</code> stores smaller integer values.</li>
+                    <li><code>long</code> stores larger integer values.</li>
+                    <li><code>byte</code> stores values from -128 to 127.</li>
+                    <li><code>float</code> stores decimal values.</li>
+                    <li><code>double</code> stores decimal values with greater precision.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Suffixes -->
+
+        <section id="suffixes">
+            <h2>4. Why Do We Use L and f?</h2>
+
+            <h3>Long (L)</h3>
+
+            <p>
+                Java treats ordinary integer literals
+                as int by default.
+            </p>
+
+            <pre><code>long l = 123456789L;</code></pre>
+
+            <p>
+                The L suffix tells the compiler that
+                the literal is a long value.
+            </p>
+
+            <div class="highlight">
+                <strong>Note:</strong>
+                The L suffix is not required if the integer
+                literal fits within the int range.
+
+                <pre><code>long l = 123456789;</code></pre>
+
+                This is also valid Java.
+            </div>
+
+            <h3>Float (f)</h3>
+
+            <p>
+                Java treats decimal literals as double
+                by default.
+            </p>
+
+            <h3>Incorrect:</h3>
+
+            <pre><code>float f = 3.14;</code></pre>
+
+            <h3>Correct:</h3>
+
+            <pre><code>float f = 3.14f;</code></pre>
+
+            <p>
+                The f suffix tells the compiler
+                to treat the decimal literal as float.
+            </p>
+        </section>
+
+        <!-- Conversion -->
+
+        <section id="conversion">
+            <h2>5. Lossy Conversion</h2>
+
+            <p>
+                Lossy conversion happens when converting
+                a value from one data type to another
+                may cause information or precision to be lost.
+            </p>
+
+            <p>
+                Java does not automatically allow
+                a double value to be assigned to
+                a float variable.
+            </p>
+
+            <h3>Example:</h3>
+
+            <pre><code>double d = 3.141592653589793;
+
+float f = (float) d;</code></pre>
+
+            <p>
+                Here, explicit casting converts
+                the double value into float.
+                Some precision may be lost.
+            </p>
+
+            <div class="highlight">
+                <strong>Remember:</strong>
+                Use L for long literals when needed,
+                and f for float literals to avoid
+                incompatible type errors.
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>☕ Java Learning Notes | Learn • Practice • Build</p>
+        <p>Created by Meet Sharma</p>
+    </footer>
+
+</body>
+</html>
