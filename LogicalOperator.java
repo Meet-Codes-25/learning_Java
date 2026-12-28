@@ -10,7 +10,7 @@ int y=7;
 boolean result = a < b && a == x;
 System.out.println(result); 
 //Or operator denoted by ||
-boolean result2 = a < b || a != x;
+boolean result2 = a < b || a != y;
 System.out.println(result2); 
 
 
@@ -25,5 +25,6 @@ System.out.println(result2);
 // true   false   false    true     false
 // false  true    false    true     true
 // false  false   false    false    true
+
 }    
 }

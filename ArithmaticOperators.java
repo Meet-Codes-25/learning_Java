@@ -53,6 +53,7 @@ class ArithmaticOperators {
         System.out.println("Value of a before pre decrement: "+a);
         System.out.println("value of a using pre decrement: "+ --a);
         System.out.println("value of a after pre decrement: "+a);
+        obj.close();
 
     }
     

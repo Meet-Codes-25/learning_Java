@@ -24,7 +24,8 @@ public class TernaryOperator
 // If the condition is true, the first value is selected.
 // If the condition is false, the second value is selected.
 
-    
+    obj.close();
+
 }
     
 }

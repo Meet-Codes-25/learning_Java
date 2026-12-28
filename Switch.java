@@ -54,5 +54,7 @@ public class Switch {
         System.out.println("Thank you and get lost");
     }
     }
+    obj.close();
+
 }
 }
