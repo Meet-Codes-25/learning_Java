@@ -10,8 +10,8 @@ int y=7;
 boolean result = a < b && a == x;
 System.out.println(result); 
 //Or operator denoted by ||
-boolean result = a < b || a != x;
-System.out.println(result); 
+boolean result2 = a < b || a != x;
+System.out.println(result2); 
 
 
 // LOGICAL OPERATORS IN JAVA
